@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kevin De-Tai Wang | Computer Engineering</title>
+<meta name="description" content="Kevin De-Tai Wang, Toronto-based computer engineering student at York University and Team Canada fencer. Projects in computer vision, robotics and systems.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#home" aria-label="Kevin De-Tai Wang home">Kevin De-Tai Wang<span>.</span></a>
+<nav id="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#leadership">Leadership</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+</div></header>
+<main>
+<section class="hero" id="home">
+<canvas aria-hidden="true"></canvas>
+<div class="intro">
+<div class="location">Toronto, Canada</div>
+<h1>Kevin De-Tai Wang<span>.</span></h1>
+<p>Computer Engineering at York University</p>
+<div class="focus">Machine Learning &nbsp;·&nbsp; Robotics &nbsp;·&nbsp; Computer Engineering</div>
+<div class="actions"><a class="primary" href="#projects">View projects</a><a class="resume" href="Kevin-Wang-Resume.pdf" download="Kevin-De-Tai-Wang-Resume.pdf"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Résumé</a>
+<a href="https://github.com/kevinwdt" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" class="github"><path d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2.16c-3.21.69-3.89-1.37-3.89-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.77.12 3.06.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.27 5.69.41.36.78 1.06.78 2.14v3.19c0 .32.21.68.8.56A11.5 11.5 0 0 0 12 .8Z"/></svg></a>
+<a href="mailto:kevinwangfencing@gmail.com" aria-label="Email Kevin De-Tai Wang" title="Email Kevin De-Tai Wang"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg></a></div>
+</div>
+<a class="scroll" href="#about" aria-label="Scroll to about"><i></i></a>
+</section>
+<section class="wrap block" id="about">
+<h2>About me<span>.</span></h2>
+<p class="bio">I’m Kevin De-Tai Wang, a computer engineering student at York University looking for early-career roles in machine learning, robotics, and software engineering.</p>
+<p class="bio">I’ve represented Canada in fencing. My Fencing AI project brings the sport into my engineering work by using computer vision to measure how athletes move. I’ve also worked on how robots navigate around people and how engineers can spot problems in edge devices.</p>
+<p class="bio"><strong>Languages</strong> &nbsp; English, Mandarin, and Cantonese</p>
+</section>
+<section class="wrap block" id="projects">
+<h2>Selected projects<span>.</span></h2>
+<div class="grid">
+<article>
+<button class="shot fencing" aria-label="Enlarge screenshot: Fencing footage with pose keypoints and the corresponding video frame"><img src="fencing.png" alt="Fencing footage with pose keypoints and the corresponding video frame" loading="lazy"><span>Enlarge</span></button>
+<h3>Fencing AI</h3><div class="stack">Python · YOLOv8 · OpenCV · BoT-SORT</div><p>How does a fencer’s posture change during a lunge? I built a video pipeline that tracks athletes and estimates joint angles frame by frame.</p>
+<div class="resources"><a href="https://github.com/kevinwdt/Kevin-Fencing-AI" target="_blank" rel="noopener">GitHub · Private</a><details><summary>Project details</summary><p>YOLOv8 detects fencers and estimates their poses. BoT-SORT keeps track of each athlete across frames. I used NumPy to calculate angles from the pose keypoints and trace the path of the blade tip.</p></details></div>
+</article>
+<article>
+<button class="shot edge" aria-label="Enlarge screenshot: Live device dashboard showing healthy, warning, and critical readings"><img src="edge.png" alt="Live device dashboard showing healthy, warning, and critical readings" loading="lazy"><span>Enlarge</span></button>
+<h3>Edge Device Health Check</h3><div class="stack">scikit-learn · MQTT · Flask · SQLite</div><p>For our capstone with PLC Group Inc., I led the system design and built a model that classifies IoT device health into three levels.</p>
+<div class="resources"><a href="https://github.com/kevinwdt/AI-Powered-Edge-Device-Health-Check" target="_blank" rel="noopener">View on GitHub</a><details><summary>Project details</summary><p>I designed an MQTT pipeline to collect CPU, memory, disk, and temperature readings. I cleaned the data with pandas and NumPy, trained a Random Forest in scikit-learn, and built a live Flask dashboard backed by SQLite.</p></details></div>
+</article>
+<article>
+<button class="shot mainframe" aria-label="Enlarge screenshot: COBOL job PRIMCOB1 completed with return code 0000"><img src="mainframe.png" alt="COBOL job PRIMCOB1 completed with return code 0000" loading="lazy"><span>Enlarge</span></button>
+<h3>Mainframe MCP Server</h3><div class="stack">Rust · MCP · Bash · Hercules</div><p>I wrote a Rust server that lets an AI agent submit a COBOL job to a mainframe and check the result.</p>
+<details><summary>Project details</summary><p>The server connects agents to MVS 3.8J running on Hercules through x3270. I wrote a Bash script to check that the environment was ready and demonstrated a successful run with return code 0000.</p></details>
+</article>
+<article>
+<button class="shot navigation" aria-label="Enlarge screenshot: Local latency benchmark for Qwen 2.5 and two Llama models"><strong>Local model latency</strong><img src="navigation.png" alt="Local latency benchmark for Qwen 2.5 and two Llama models" loading="lazy"><small>3 runs per model</small><span>Enlarge</span></button>
+<h3>Socially Aware Robot Navigation</h3><div class="stack">ROS 2 · Nav2 · LLM integration</div><p>For Social-SLM-NAV, I worked on the layer that checks a language model’s navigation decisions before a robot acts on them.</p>
+<div class="resources"><a href="https://github.com/kevinwdt/social-slm-robot-navigation" target="_blank" rel="noopener">View on GitHub</a><details><summary>Project details</summary><p>In this ROS 2 and Nav2 course project, I implemented checks for invalid model responses and outdated information. I also wrote automated tests for the decision layer.</p></details></div>
+</article>
+</div></section>
+<section class="wrap block" id="experience"><h2>Experience<span>.</span></h2>
+<div class="row"><div><h3>Kevares Autonomous Services</h3>Canada · 2026</div><div><b>AI/ML Engineer Intern</b><p>I worked on object detection with Python and YOLO and path generation with ROS for autonomous robots.</p></div></div>
+<div class="row"><div><h3>FlyRank</h3>Remote · 2026</div><div><b>Machine Learning Internship Program · Project-based</b><p>I trained a Random Forest to rank content by engagement. I kept each client’s data in a single split to prevent leakage. On 12,662 held-out rows, the model achieved 0.788 ROC-AUC and 100% precision at 50.</p></div></div>
+<div class="row"><div><h3>Foxway</h3>Hong Kong · 2026</div><div><b>Linux and Networking Intern</b><p>I deployed a networking proof of concept on an Ubuntu server with Docker Compose, Xray, and Redis. I configured private Redis access and verified service startup and TCP connectivity.</p></div></div>
+</section>
+<section class="wrap block" id="leadership"><h2>Education &amp; leadership<span>.</span></h2>
+<div class="row"><div><h3>York University</h3>Expected December 2026</div><div><b>BEng (Honours) in Computer Engineering</b><p>Lassonde School of Engineering, Toronto</p></div></div>
+<div class="row"><div><h3>Team Canada</h3>International fencing</div><div><b>National team fencer</b><p>I’ve represented Canada internationally and competed for York’s varsity team. As president of York’s fencing club, I managed recruitment and coordinated with university athletics.</p></div></div></section>
+<section class="wrap block" id="skills"><h2>Technical skills<span>.</span></h2>
+<div class="row"><h3>Programming</h3><div>Python, Rust, C/C++, Java, SQL, JavaScript, Verilog, MATLAB, Assembly</div></div>
+<div class="row"><h3>Machine learning &amp; vision</h3><div>scikit-learn, YOLO, OpenCV, pandas, NumPy, Matplotlib, model evaluation, LLM integration, AI agents, MCP</div></div>
+<div class="row"><h3>Robotics &amp; systems</h3><div>ROS 2, Nav2, Linux, Docker, MQTT, Git, SSH, PostgreSQL, AWS, React</div></div>
+<div class="row"><h3>Certifications</h3><div>AWS Educate Cloud 101, Introduction to Generative AI</div></div>
+</section></main>
+<footer id="contact"><div class="wrap"><h2>Get in touch<span>.</span></h2><a href="mailto:kevinwangfencing@gmail.com">kevinwangfencing@gmail.com</a><div class="bottom">Kevin De-Tai Wang<a href="https://github.com/kevinwdt">GitHub</a><a href="#home">Back to top</a></div></div></footer>
+<dialog aria-labelledby="caption">
+<form method="dialog"><p id="caption"></p><button>Close</button></form>
+<div class="full"><img alt=""></div>
+</dialog>
+<script src="orbit.js"></script>
+<script>
+const viewer = document.querySelector('dialog')
+const photo = viewer.querySelector('img')
+for (const button of document.querySelectorAll('.shot')) {
+  button.onclick = () => {
+    const thumbnail = button.querySelector('img')
+    photo.src = thumbnail.src
+    photo.alt = thumbnail.alt
+    viewer.querySelector('p').textContent = thumbnail.alt
+    viewer.showModal()
+    viewer.querySelector('.full').scrollLeft = 0
+  }
+}
+viewer.onclick = event => {
+  if (event.target === viewer) viewer.close()
+}
+const menu = document.querySelector('#menu')
+const links = document.querySelector('#links')
+function toggleMenu(open) {
+  links.classList.toggle('open', open)
+  menu.setAttribute('aria-expanded', open)
+  menu.textContent = open ? 'Close' : 'Menu'
+}
+menu.onclick = () => toggleMenu(!links.classList.contains('open'))
+links.onclick = () => toggleMenu(false)
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') toggleMenu(false)
+})
+</script>
+</body></html>
